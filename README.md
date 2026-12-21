@@ -48,7 +48,7 @@ with an interactive frontend for patient input and CSV analysis.
 
 ![Dataset Graphs](assets/graphs.png)
 
-## 📊 Dataset Insights
+##  Dataset Insights
 
 - **Total records:** 768
 - **Non-diabetic:** 500 (65.1%)
@@ -68,17 +68,17 @@ with an interactive frontend for patient input and CSV analysis.
 | Age | Age in years |
 | Outcome | 1 = Diabetic, 0 = Non-diabetic |
 
-> ⚠️ Zeros in Glucose, BloodPressure, SkinThickness, Insulin and BMI
+>  Zeros in Glucose, BloodPressure, SkinThickness, Insulin and BMI
 > are missing values and are replaced with the median during preprocessing.
 
-## ✨ Features
+##  Features
 
 - Patient risk assessment form with risk percentage
 - CSV upload with instant dataset analysis
 - Outcome distribution and average-value charts
 - Multiple ML models: Logistic Regression, Random Forest, XGBoost
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python, Pandas, NumPy
 - Scikit-learn, XGBoost

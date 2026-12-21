@@ -1,6 +1,6 @@
 # Diabetes Prediction from Medical Records
 
-This repository contains the original uploaded Python project file, preserved **without changing its code**.
+This repository contains the original uploaded Python project file, preserved **without changing its code**. 
 
 ## Project file
 

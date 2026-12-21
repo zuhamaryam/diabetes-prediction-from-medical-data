@@ -110,18 +110,5 @@ xgboost
 2. Open `diabetes_analysis.html` in a browser
 3. Enter patient values or upload the CSV to view analysis and graphs
 
-## 📁 Project Structure
 
-```text
-├── diabetes_analysis.html   # Frontend
-├── diabetes_dataset.csv     # Dataset (768 rows)
-├── requirements.txt
-├── assets/
-│   └── graphs.png           # EDA graphs
-└── README.md
-```
 
-## ⚠️ Disclaimer
-
-Educational screening tool only, not a medical diagnosis.
-Please confirm any result with a doctor and proper lab tests.
